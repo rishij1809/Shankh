@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owner Portal - Shankh Global Logistics</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+
+    <!-- Login Section -->
+    <div id="login-container" class="login-container">
+        <div class="login-box">
+            <img src="assets/logo.jpeg" alt="Logo" class="portal-logo">
+            <h2>Owner Portal</h2>
+            <p>Please enter the secure PIN to access leads.</p>
+            <form id="login-form">
+                <input type="password" id="pin" placeholder="Enter PIN" required>
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+            <p id="login-error" class="error-msg"></p>
+        </div>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div id="dashboard-container" class="dashboard-container" style="display: none;">
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="assets/logo.jpeg" alt="Logo" class="dashboard-logo">
+                <h2>Leads Dashboard</h2>
+            </div>
+            <button id="logout-btn" class="btn btn-outline">Logout</button>
+        </header>
+        
+        <main class="dashboard-main">
+            <div class="stats-row">
+                <div class="stat-card">
+                    <h3>Total Leads</h3>
+                    <p id="total-leads">0</p>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table class="leads-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Service Interest</th>
+                            <th>Message</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leads-tbody">
+                        <!-- Leads will be injected here -->
+                    </tbody>
+                </table>
+                <div id="no-leads" class="no-leads" style="display: none;">
+                    <p>No leads found.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="portal.js"></script>
+</body>
+</html>
